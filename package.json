@@ -17,6 +17,7 @@
     "prisma:deploy": "prisma migrate deploy",
     "prisma:generate": "prisma generate",
     "prisma:seed": "prisma db seed",
+    "prisma:data-seed": "tsx prisma/data-seed.ts",
     "prisma:studio": "prisma studio"
   },
   "repository": {

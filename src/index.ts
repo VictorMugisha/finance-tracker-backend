@@ -9,6 +9,7 @@ import { expensesRouter } from "./modules/expenses/expenses.route.js"
 import { membersRouter } from "./modules/members/members.route.js"
 import { paymentsRouter } from "./modules/payments/payments.route.js"
 import { permissionsRouter } from "./modules/permissions/permissions.route.js"
+import { profileRouter } from "./modules/profile/profile.route.js"
 import { recurringRouter } from "./modules/recurring-contributions/recurring-contributions.route.js"
 import { statsRouter } from "./modules/stats/stats.route.js"
 import { usersRouter } from "./modules/users/users.route.js"
@@ -97,6 +98,7 @@ app.use("/expenses", expensesRouter)
 app.use("/stats", statsRouter)
 app.use("/users", usersRouter)
 app.use("/permissions", permissionsRouter)
+app.use("/profile", profileRouter)
 
 app.use(errorMiddleware)
 
